@@ -2,6 +2,8 @@
 
 Version 0.1.0 publishes the AUTHORITY.md 0.1.0 draft. Publishers use the declaration to say which software artifacts they support. Consumers decide which claims to accept. The site includes worked examples and the downloadable declaration. [Published release](https://github.com/f1b0-gh/authoritativesoftware.org/releases/tag/v0.1.0) · [Declaration text](docs/declaration.md)
 
+[Architecture](ARCHITECTURE.md)
+
 ## Run the site locally
 
 Use Node 24.
